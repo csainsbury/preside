@@ -1,0 +1,50 @@
+{
+  "icd10_file": "data/icd10_diagnoses.csv",
+  "prescription_file": "data/prescriptions.csv",
+  "settings": {
+    "icd10_lookback_years": 10,
+    "prescription_lookback_years": 2,
+    "include_family_history": true,
+    "generate_summary_report": true
+  },
+  "column_mappings": {
+    "icd10_columns": {
+      "subject_id": [
+        "LinkId",
+        "PatientId",
+        "PatId"
+      ],
+      "diagnosis_date": [
+        "DiagnosisDate",
+        "EventDate",
+        "Date"
+      ],
+      "icd10_code": [
+        "ICD10Code",
+        "DiagnosisCode",
+        "Code"
+      ]
+    },
+    "prescription_columns": {
+      "subject_id": [
+        "LinkId",
+        "PatientId",
+        "PatId"
+      ],
+      "prescription_date": [
+        "PrescriptionDate",
+        "EventDate",
+        "Date"
+      ],
+      "drug_name": [
+        "DrugName",
+        "GenericName",
+        "ProductName"
+      ],
+      "bnf_code": [
+        "BNFCode",
+        "BNF_Code"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+subject_id,age,gender,bmi,sbp,cholesterol_ratio,ethnicity,smoking_status,family_history_cvd,atrial_fibrillation,rheumatoid_arthritis,chronic_kidney_disease,severe_mental_illness,systemic_lupus_erythematosus,treated_hypertension,type1_diabetes,type2_diabetes,migraine,corticosteroids,atypical_antipsychotics,erectile_dysfunction,sbp_variability,townsend_score
+100001,65,M,28.5,140,4.2,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0.5
+100002,72,F,25.3,135,3.8,1,2,1,1,0,0,0,0,1,0,0,1,0,0,0,0,-0.2
+100003,58,M,32.1,155,5.1,0,1,0,0,1,1,0,0,1,0,1,0,1,0,1,2.1,1.2
+100004,45,F,22.8,120,3.2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1.5
+100005,78,M,29.7,165,4.8,2,3,1,0,0,1,0,0,1,0,1,0,0,1,0,1.8,0.8
+100006,52,F,26.4,128,3.9,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0.3
+100007,69,M,35.2,148,5.3,0,0,1,1,1,0,0,0,1,1,0,0,0,0,0,1.5,2.1
+100008,63,F,24.1,142,4.1,3,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,-0.8
+100009,56,M,31.8,159,4.9,0,2,0,0,0,1,0,0,1,0,1,0,0,0,1,2.3,1.7
+100010,41,F,27.3,118,3.5,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,-2.1

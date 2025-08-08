@@ -1,0 +1,13 @@
+# QRISK3 Population Processing Requirements
+# Minimal dependencies for TRE environments
+
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Optional: For enhanced performance with large datasets
+# pyarrow>=10.0.0  # For faster CSV I/O
+# numba>=0.56.0    # For JIT compilation (if needed)
+
+# Development/Testing (not required for production)
+# pytest>=7.0.0
+# jupyter>=1.0.0

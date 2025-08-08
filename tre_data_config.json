@@ -1,0 +1,16 @@
+{
+  "demographic_file": "QRISK3/data_example/demog_all2.txt",
+  "clinical_files": {
+    "bmi": "QRISK3/data_example/BMISetDTclean.csv",
+    "sbp": "QRISK3/data_example/SBPsetDTclean.csv",
+    "hdl_cholesterol": "QRISK3/data_example/HDLCholesterol_clean.csv",
+    "ldl_cholesterol": "QRISK3/data_example/LDLCholesterol_clean.csv",
+    "creatinine": "QRISK3/data_example/creatClean.csv",
+    "egfr": "QRISK3/data_example/egfrClean.csv"
+  },
+  "drug_file": "QRISK3/data_example/all_drugs_categorical_cols.csv",
+  "output_settings": {
+    "chunk_size": 10000,
+    "include_intermediate_files": false
+  }
+}
